@@ -87,6 +87,7 @@ include:
 
 sass:
   style: compressed
+  sass_dir: _sass
   quiet_deps: true                # hide warnings from vendored Bootstrap SCSS
   silence_deprecations: [import]  # Bootstrap 5.3 still uses @import
   sourcemap: development          # no .map file in production builds
