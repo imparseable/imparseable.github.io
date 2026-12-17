@@ -2,10 +2,15 @@
 ---
 
 {% comment %}
+  Remove citation number from the beginning of the reference.
+  Jekyll Scholar adds [#] at the start by default.
+{% endcomment %}
+{% assign ref = reference | regex_replace: '^\[\d+\]\s*', '' %}
+
+{% comment %}
   Bold the site owner's name. Uses scholar.last_name / scholar.first_name
   from _config.yml; the first matching form wins.
 {% endcomment %}
-{% assign ref = reference %}
 {% if site.scholar.last_name and site.scholar.first_name %}
   {% assign bolded = false %}
   {% for first in site.scholar.first_name %}

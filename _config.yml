@@ -1,20 +1,20 @@
 # ============================================================
 # STEP 1: Your Identity (required)
 # ============================================================
-name: "Richard Feynman"
-title: "Professor of Physics"
-institution: "California Institute of Technology"
-email: richard@university.edu
+name: "Laura Ridenour"
+title: "Assistant Professor"
+institution: "University of Missouri"
+email: ridenourle@missouri.edu
 photo: headshot.jpg  # place your photo in images/
 
 # ============================================================
 # STEP 2: Your Links (optional -- leave blank to hide an icon)
 # ============================================================
 links:
-  google_scholar: "https://scholar.google.com/citations?user=B7vSqZsAAAAJ"
-  github: "https://github.com/"
-  researchgate: "https://www.researchgate.net/"
-  orcid: ""
+  google_scholar: "https://scholar.google.com/citations?user=EVug4t0AAAAJ"
+  github: "https://github.com/imparseable"
+  researchgate: "https://www.researchgate.net/profile/Laura-Ridenour-2"
+  orcid: "https://orcid.org/0000-0003-0460-789X"
   twitter: ""
   linkedin: ""
   cv: ""  # e.g., "papers/cv.pdf"
@@ -51,8 +51,6 @@ nav_pages:
   - name: publications
   - name: talks
   - name: research
-  - name: software
-  - name: team
   - name: teaching
   - name: blog
 

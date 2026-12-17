@@ -2,20 +2,17 @@
 # Each entry needs: course, title
 # Optional: term, role, url, description
 
-- course: Physics 1, 2, 3
-  title: The Feynman Lectures on Physics
-  term: 1961-63
-  url: https://www.feynmanlectures.caltech.edu/
+- course: ISLT 7301
+  title: Library and Information Technology
+  role: faculty owner
 
-- course: Physics 219
-  title: Quantum Computing
-  term: 1986
+- course: ISLT 7313
+  title: Collection Access and Management
 
-- course: Graduate Seminar
-  title: Quantum Electrodynamics
-  term: 1953-88
+- course: ISLT 8201
+  title: Python for Information Science
+  role: faculty owner
 
-- course: Physics X
-  title: Informal undergraduate Q&A sessions
-  term: 1961-78
-  description: Weekly sessions where undergraduates could ask about anything in physics.
+- course: ISLT 9466
+  title: Data Storytelling
+  role: faculty owner
